@@ -3,16 +3,16 @@
   "schemaVersion": 1,
   "packageName": "com.example",
   "channel": "direct-apk",
-  "latestVersionCode": 4,
-  "latestVersionName": "1.0.3",
+  "latestVersionCode": 5,
+  "latestVersionName": "1.0.4",
   "minSupportedAndroidSdk": 24,
-  "apkUrl": "https://github.com/farukjontykhatri-pixel/khatri-heros-updates/releases/download/v1.0.3-vc4-20261218T110040Z/khatri-heros-v1.0.3-vc4-debug.apk",
+  "apkUrl": "https://github.com/farukjontykhatri-pixel/khatri-heros-updates/releases/download/v1.0.4-vc5-20261222T185503Z/khatri-heros-v1.0.4-vc5-debug.apk",
   "apkSizeBytes": 73954898,
-  "apkSha256": "a7076cebb92dd60fcf1c616933b2cf5348c4dc60241956d176989e2f0ec884e5",
+  "apkSha256": "e91956ec65a6a018014c7f6d0f8558e27b6bc6b322435c6770bbbb70442a3602",
   "expectedSignerSha256": "1f6078c8285e462d2e2d10a0abf966cf26c9fbaea5e46163ae52fea595d30f22",
-  "publishedAtEpochMillis": 1797591648863,
+  "publishedAtEpochMillis": 1797965714841,
   "releaseNotes": [
-    "KHATRI HERO'S 1.0.3 (Build 4)"
+    "KHATRI HERO'S 1.0.4 (Build 5)"
   ],
   "mandatory": false
 }
